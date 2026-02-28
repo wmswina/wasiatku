@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="90" viewBox="0 0 1440 90" preserveAspectRatio="none">
+  <!--
+    Islamic muqarnas / pointed arch border divider
+    A row of pointed/horseshoe arches with arabesque fill
+  -->
+  <defs>
+    <pattern id="geo" x="0" y="0" width="80" height="90" patternUnits="userSpaceOnUse">
+      <!-- Pointed arch silhouette -->
+      <path d="M0,90 L0,45 Q0,0 40,0 Q80,0 80,45 L80,90 Z"
+        fill="#1a4731" stroke="#c9a84c" stroke-width="1"/>
+      <!-- Inner arch line -->
+      <path d="M8,90 L8,50 Q8,10 40,10 Q72,10 72,50 L72,90"
+        fill="none" stroke="#c9a84c" stroke-width="0.7" opacity="0.5"/>
+      <!-- Keystone diamond at apex -->
+      <polygon points="40,4 46,12 40,20 34,12"
+        fill="#c9a84c" opacity="0.7"/>
+      <!-- Side petal circles -->
+      <circle cx="15" cy="55" r="6" fill="none" stroke="#c9a84c" stroke-width="0.7" opacity="0.4"/>
+      <circle cx="65" cy="55" r="6" fill="none" stroke="#c9a84c" stroke-width="0.7" opacity="0.4"/>
+      <!-- Bottom ornament -->
+      <circle cx="40" cy="78" r="5" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.5"/>
+      <line x1="40" y1="72" x2="40" y2="68" stroke="#c9a84c" stroke-width="0.8" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="90" fill="url(#geo)"/>
+</svg>

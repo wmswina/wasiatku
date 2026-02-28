@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <!--
+    Girih tile background pattern (Islamic geometric tiling)
+    Used as subtle full-section background
+  -->
+  <defs>
+    <pattern id="girih" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+      <!-- Decagon-inspired Girih tile -->
+      <!-- Main 10-sided shape approximation -->
+      <polygon
+        points="50,5 65,12 78,25 82,42 78,58 65,70 50,77 35,70 22,58 18,42 22,25 35,12"
+        fill="none" stroke="#c9a84c" stroke-width="0.6" opacity="0.18"/>
+      <!-- Bowtie connectors at cardinal points -->
+      <polygon points="50,5 55,15 50,20 45,15" fill="#c9a84c" opacity="0.08"/>
+      <polygon points="50,77 55,85 50,95 45,85" fill="#c9a84c" opacity="0.08"/>
+      <polygon points="5,50 15,45 20,50 15,55" fill="#c9a84c" opacity="0.08"/>
+      <polygon points="95,50 85,45 80,50 85,55" fill="#c9a84c" opacity="0.08"/>
+      <!-- Cross lines -->
+      <line x1="50" y1="0" x2="50" y2="100" stroke="#c9a84c" stroke-width="0.3" opacity="0.1"/>
+      <line x1="0" y1="50" x2="100" y2="50" stroke="#c9a84c" stroke-width="0.3" opacity="0.1"/>
+      <line x1="0" y1="0" x2="100" y2="100" stroke="#c9a84c" stroke-width="0.3" opacity="0.06"/>
+      <line x1="100" y1="0" x2="0" y2="100" stroke="#c9a84c" stroke-width="0.3" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="600" fill="url(#girih)"/>
+</svg>

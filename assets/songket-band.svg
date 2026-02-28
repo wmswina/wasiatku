@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="60" viewBox="0 0 1440 60">
+  <!--
+    Songket-inspired horizontal band
+    Repeating bunga (flower) motif found in traditional Malaysian songket weaving
+  -->
+  <defs>
+    <pattern id="songket" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <!-- Outer diamond frame (wajik) -->
+      <polygon points="30,2 58,30 30,58 2,30"
+        fill="none" stroke="#c9a84c" stroke-width="1.2" opacity="0.6"/>
+      <!-- Inner diamond -->
+      <polygon points="30,12 48,30 30,48 12,30"
+        fill="none" stroke="#c9a84c" stroke-width="0.7" opacity="0.35"/>
+      <!-- Bunga tanjung (8-petal flower) -->
+      <ellipse cx="30" cy="21" rx="3" ry="6" fill="#c9a84c" opacity="0.4" transform="rotate(0,30,30)"/>
+      <ellipse cx="30" cy="21" rx="3" ry="6" fill="#c9a84c" opacity="0.4" transform="rotate(45,30,30)"/>
+      <ellipse cx="30" cy="21" rx="3" ry="6" fill="#c9a84c" opacity="0.4" transform="rotate(90,30,30)"/>
+      <ellipse cx="30" cy="21" rx="3" ry="6" fill="#c9a84c" opacity="0.4" transform="rotate(135,30,30)"/>
+      <!-- Center of flower -->
+      <circle cx="30" cy="30" r="4" fill="#c9a84c" opacity="0.55"/>
+      <circle cx="30" cy="30" r="1.8" fill="#1a4731" opacity="0.7"/>
+      <!-- Corner dots (rekaan bintang) -->
+      <circle cx="30" cy="2"  r="2" fill="#c9a84c" opacity="0.5"/>
+      <circle cx="58" cy="30" r="2" fill="#c9a84c" opacity="0.5"/>
+      <circle cx="30" cy="58" r="2" fill="#c9a84c" opacity="0.5"/>
+      <circle cx="2"  cy="30" r="2" fill="#c9a84c" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="60" fill="url(#songket)"/>
+</svg>

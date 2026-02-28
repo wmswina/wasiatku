@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <!--
+    Bunga Raya (Hibiscus) – Malaysian national flower
+    Used as decorative section bullet / accent
+  -->
+  <defs>
+    <style>
+      .petal { fill: #c9a84c; opacity: 0.75; }
+      .stamen { fill: #1a4731; }
+    </style>
+  </defs>
+  <!-- 5 petals -->
+  <ellipse class="petal" cx="40" cy="14" rx="9" ry="18" transform="rotate(0,40,40)"/>
+  <ellipse class="petal" cx="40" cy="14" rx="9" ry="18" transform="rotate(72,40,40)"/>
+  <ellipse class="petal" cx="40" cy="14" rx="9" ry="18" transform="rotate(144,40,40)"/>
+  <ellipse class="petal" cx="40" cy="14" rx="9" ry="18" transform="rotate(216,40,40)"/>
+  <ellipse class="petal" cx="40" cy="14" rx="9" ry="18" transform="rotate(288,40,40)"/>
+  <!-- Petal veins -->
+  <line x1="40" y1="22" x2="40" y2="4" stroke="#1a4731" stroke-width="0.7" opacity="0.4" transform="rotate(0,40,40)"/>
+  <line x1="40" y1="22" x2="40" y2="4" stroke="#1a4731" stroke-width="0.7" opacity="0.4" transform="rotate(72,40,40)"/>
+  <line x1="40" y1="22" x2="40" y2="4" stroke="#1a4731" stroke-width="0.7" opacity="0.4" transform="rotate(144,40,40)"/>
+  <line x1="40" y1="22" x2="40" y2="4" stroke="#1a4731" stroke-width="0.7" opacity="0.4" transform="rotate(216,40,40)"/>
+  <line x1="40" y1="22" x2="40" y2="4" stroke="#1a4731" stroke-width="0.7" opacity="0.4" transform="rotate(288,40,40)"/>
+  <!-- Center stamen column -->
+  <circle cx="40" cy="40" r="10" class="stamen" opacity="0.85"/>
+  <circle cx="40" cy="40" r="6"  fill="#c9a84c" opacity="0.9"/>
+  <circle cx="40" cy="40" r="2.5" class="stamen"/>
+  <!-- Stamen tips (anther dots) -->
+  <circle cx="40" cy="29" r="2" fill="#c9a84c" opacity="0.8"/>
+  <circle cx="40" cy="29" r="2" fill="#c9a84c" opacity="0.8" transform="rotate(60,40,40)"/>
+  <circle cx="40" cy="29" r="2" fill="#c9a84c" opacity="0.8" transform="rotate(120,40,40)"/>
+  <circle cx="40" cy="29" r="2" fill="#c9a84c" opacity="0.8" transform="rotate(180,40,40)"/>
+  <circle cx="40" cy="29" r="2" fill="#c9a84c" opacity="0.8" transform="rotate(240,40,40)"/>
+  <circle cx="40" cy="29" r="2" fill="#c9a84c" opacity="0.8" transform="rotate(300,40,40)"/>
+</svg>

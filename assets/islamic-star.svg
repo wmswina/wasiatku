@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <!-- Islamic 8-pointed star (Rub el Hizb inspired) -->
+  <defs>
+    <style>.star-fill{fill:#c9a84c;}.star-outline{fill:none;stroke:#c9a84c;stroke-width:1;}</style>
+  </defs>
+  <!-- Outer octagon ring -->
+  <polygon points="60,8 80,20 99,20 111,40 111,60 99,80 80,99 60,111 40,99 21,80 9,60 9,40 21,20 40,20"
+    fill="none" stroke="#c9a84c" stroke-width="1.2" opacity="0.4"/>
+  <!-- 8-pointed star body -->
+  <polygon points="60,18 68,44 95,44 73,60 81,86 60,70 39,86 47,60 25,44 52,44"
+    fill="#c9a84c" opacity="0.18"/>
+  <!-- Inner square rotated 45deg -->
+  <rect x="42" y="42" width="36" height="36" transform="rotate(45,60,60)"
+    fill="none" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+  <!-- Center circle -->
+  <circle cx="60" cy="60" r="10" fill="none" stroke="#c9a84c" stroke-width="1.2" opacity="0.7"/>
+  <circle cx="60" cy="60" r="4" fill="#c9a84c" opacity="0.5"/>
+  <!-- Petal/arabesque around center -->
+  <circle cx="60" cy="42" r="5" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.4"/>
+  <circle cx="60" cy="78" r="5" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.4"/>
+  <circle cx="42" cy="60" r="5" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.4"/>
+  <circle cx="78" cy="60" r="5" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.4"/>
+</svg>

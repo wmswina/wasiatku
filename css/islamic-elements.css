@@ -1,0 +1,417 @@
+/* ============================================================
+   WasiatKu – Islamic & Malay Traditional Design Elements
+   islamic-elements.css
+   ============================================================ */
+
+/* ===== IMPORT ADDITIONAL ARABIC FONT ===== */
+/* Uses Amiri & Noto Naskh Arabic already loaded in HTML */
+
+/* ===================================================
+   1. ISLAMIC GEOMETRIC BACKGROUND PATTERNS (CSS-only)
+   =================================================== */
+
+/* Reusable girih tile background via CSS */
+.bg-girih {
+  background-color: var(--green-deep);
+  background-image:
+    url('../assets/girih-bg.svg');
+  background-size: 120px 120px;
+}
+
+/* Repeating 8-pointed star tile overlay */
+.bg-star-tile {
+  background-image:
+    repeating-conic-gradient(
+      rgba(201,168,76,0.04) 0deg 10deg,
+      transparent 10deg 45deg
+    ),
+    repeating-conic-gradient(
+      rgba(201,168,76,0.03) 0deg 10deg,
+      transparent 10deg 45deg
+    );
+  background-size: 60px 60px, 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+/* ===================================================
+   2. SONGKET / BUNGA BAND  – top/bottom of sections
+   =================================================== */
+
+.songket-top, .songket-bottom {
+  position: absolute;
+  left: 0; right: 0;
+  height: 60px;
+  background-image: url('../assets/songket-band.svg');
+  background-repeat: repeat-x;
+  background-size: auto 60px;
+  pointer-events: none;
+  z-index: 2;
+}
+.songket-top    { top: 0; }
+.songket-bottom { bottom: 0; }
+
+/* Shift section padding when songket-top is present */
+.section:has(.songket-top) {
+  padding-top: calc(var(--section-pad, 96px) + 60px);
+}
+
+/* Thin gold songket stripe (used on section edges) */
+.songket-stripe {
+  height: 6px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--gold)       0px,
+    var(--gold)        4px,
+    var(--gold-pale)   4px,
+    var(--gold-pale)  10px,
+    var(--green-deep) 10px,
+    var(--green-deep) 14px,
+    var(--gold-pale)  14px,
+    var(--gold-pale)  20px,
+    var(--gold)       20px,
+    var(--gold)       24px,
+    transparent       24px,
+    transparent       30px
+  );
+  width: 100%;
+}
+
+/* ===================================================
+   3. ARCH (MIHRAB) DIVIDER between sections
+   =================================================== */
+
+.arch-divider {
+  width: 100%;
+  height: 90px;
+  background-image: url('../assets/arch-divider.svg');
+  background-repeat: repeat-x;
+  background-size: auto 90px;
+  display: block;
+  line-height: 0;
+  overflow: hidden;
+}
+
+/* CSS-only pointed arch (used as card top accent) */
+.arch-frame {
+  position: relative;
+}
+.arch-frame::before {
+  content: '';
+  position: absolute;
+  top: -1px; left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 14px;
+  background: var(--gold);
+  clip-path: polygon(0% 100%, 50% 0%, 100% 100%);
+  opacity: 0.8;
+}
+
+/* Mihrab horseshoe arch as a pure CSS shape – used on Quran banner */
+.mihrab-arch {
+  position: relative;
+  padding-top: 60px;
+}
+.mihrab-arch::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%; 
+  transform: translateX(-50%);
+  width: 160px; height: 80px;
+  border: 2px solid var(--gold);
+  border-bottom: none;
+  border-radius: 80px 80px 0 0;
+  opacity: 0.45;
+}
+.mihrab-arch::after {
+  content: '';
+  position: absolute;
+  top: 8px; left: 50%;
+  transform: translateX(-50%);
+  width: 140px; height: 70px;
+  border: 1px solid var(--gold);
+  border-bottom: none;
+  border-radius: 70px 70px 0 0;
+  opacity: 0.25;
+}
+
+/* ===================================================
+   4. ARABESQUE BORDER LINES
+   =================================================== */
+
+/* Horizontal arabesque divider line */
+.arabesque-line {
+  height: 40px;
+  background-image: url('../assets/arabesque-border.svg');
+  background-repeat: repeat-x;
+  background-size: auto 40px;
+  width: 100%;
+  opacity: 0.65;
+}
+
+/* CSS-only repeating diamond divider (lighter weight) */
+.diamond-divider {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  justify-content: center;
+  margin: 8px 0;
+  overflow: hidden;
+  height: 20px;
+}
+.diamond-divider::before {
+  content: '◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆ ◇ ◆';
+  font-size: 9px;
+  color: var(--gold);
+  letter-spacing: 4px;
+  opacity: 0.55;
+  white-space: nowrap;
+}
+
+/* ===================================================
+   5. ISLAMIC STAR CORNER DECORATION
+   =================================================== */
+
+.star-corner {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background-image: url('../assets/islamic-star.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.35;
+  pointer-events: none;
+}
+.star-corner.top-left  { top: 16px; left: 16px; }
+.star-corner.top-right { top: 16px; right: 16px; }
+.star-corner.bot-left  { bottom: 16px; left: 16px; }
+.star-corner.bot-right { bottom: 16px; right: 16px; }
+
+/* ===================================================
+   6. WAU BULAN CORNER DECO (hero section)
+   =================================================== */
+
+.wau-deco {
+  position: absolute;
+  width: 200px;
+  height: 240px;
+  background-image: url('../assets/wau-bulan.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 1;
+}
+.wau-deco.right {
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.18;
+}
+.wau-deco.left {
+  left: 40px;
+  top: 50%;
+  transform: translateY(-50%) scaleX(-1);
+  opacity: 0.12;
+}
+
+/* ===================================================
+   7. BUNGA RAYA BULLET / SECTION ACCENT
+   =================================================== */
+
+.bunga-accent {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background-image: url('../assets/bunga-raya.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* Section tag with bunga raya prefix */
+.section-tag-malay::before {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  background-image: url('../assets/bunga-raya.svg');
+  background-size: contain;
+  vertical-align: middle;
+  margin-right: 6px;
+  opacity: 0.8;
+}
+
+/* ===================================================
+   8. BISMILLAH PANEL (calligraphy box)
+   =================================================== */
+
+.bismillah-panel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0;
+}
+.bismillah-panel img {
+  max-width: min(700px, 95vw);
+  height: auto;
+}
+
+/* Inline CSS Bismillah display (no SVG image) */
+.bismillah-box {
+  background: linear-gradient(135deg, var(--green-deep), #0d2218);
+  border: 1px solid rgba(201,168,76,0.4);
+  border-radius: 12px;
+  padding: 20px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+  max-width: 680px;
+}
+.bismillah-box::before, .bismillah-box::after {
+  content: '❧';
+  position: absolute;
+  font-size: 32px;
+  color: var(--gold);
+  opacity: 0.3;
+  top: 50%; transform: translateY(-50%);
+}
+.bismillah-box::before { left: 16px; }
+.bismillah-box::after  { right: 16px; transform: translateY(-50%) scaleX(-1); }
+.bismillah-box .inner-text {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  font-size: clamp(22px, 3vw, 34px);
+  color: var(--gold);
+  direction: rtl;
+  line-height: 1.6;
+  display: block;
+}
+.bismillah-box .inner-border {
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+/* ===================================================
+   9. QURAN VERSE CARD with Mihrab arch top
+   =================================================== */
+
+.verse-card {
+  background: linear-gradient(180deg, #0d2218 0%, var(--green-deep) 100%);
+  border-radius: 20px;
+  padding: 56px 48px 40px;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+  border: 1px solid rgba(201,168,76,0.25);
+}
+
+/* Arch top of verse card */
+.verse-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 120px; height: 56px;
+  border: 2px solid rgba(201,168,76,0.5);
+  border-bottom: none;
+  border-radius: 60px 60px 0 0;
+}
+
+/* Geometric corner stars on verse card */
+.verse-card .star-corner {
+  width: 60px;
+  height: 60px;
+  opacity: 0.2;
+}
+
+/* ===================================================
+   10. TRADITIONAL KHAT / KUFI FRAME for section headings
+   =================================================== */
+
+.khat-frame {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+.khat-frame::before, .khat-frame::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* Enlarged ornament separator (❧ fleur-de-lis style) */
+.ornament-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--gold);
+  font-size: 16px;
+  opacity: 0.6;
+  margin-bottom: 10px;
+  letter-spacing: 6px;
+}
+.ornament-row::before { content: '— ✦ ❧ ✦ —'; }
+
+/* ===================================================
+   11. SECTION BORDER ACCENTS (top/bottom gold lines)
+   =================================================== */
+
+.section-gold-border-top {
+  border-top: 3px solid transparent;
+  border-image: linear-gradient(90deg, transparent 0%, var(--gold) 30%, var(--gold) 70%, transparent 100%) 1;
+}
+.section-gold-border-bottom {
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, transparent 0%, var(--gold) 30%, var(--gold) 70%, transparent 100%) 1;
+}
+
+/* ===================================================
+   12. WAU BULAN floating BG for CTA
+   =================================================== */
+
+.cta-section .wau-deco { opacity: 0.08; }
+
+/* ===================================================
+   13. MALAY BATIK-INSPIRED CARD BACKGROUNDS
+   =================================================== */
+
+/* Subtle diagonal batik lines on why-cards */
+.why-card.batik-bg {
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 18px,
+      rgba(201,168,76,0.04) 18px,
+      rgba(201,168,76,0.04) 19px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 18px,
+      rgba(201,168,76,0.03) 18px,
+      rgba(201,168,76,0.03) 19px
+    );
+}
+
+/* ===================================================
+   14. RESPONSIVE ADJUSTMENTS
+   =================================================== */
+
+@media (max-width: 768px) {
+  .wau-deco { display: none; }
+  .arch-divider { height: 50px; }
+  .bismillah-box { padding: 16px 20px; }
+  .verse-card { padding: 48px 24px 32px; }
+  .khat-frame::before, .khat-frame::after { width: 30px; }
+  .star-corner { width: 50px; height: 50px; }
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240">
+  <!--
+    Wau Bulan (Moon Kite) – traditional Malay kite silhouette
+    Used as decorative corner element
+  -->
+  <defs>
+    <style>
+      .wau-body { fill: #1a4731; stroke: #c9a84c; stroke-width: 1.5; }
+      .wau-line  { fill: none; stroke: #c9a84c; stroke-width: 1; opacity: 0.6; }
+      .wau-moon  { fill: none; stroke: #c9a84c; stroke-width: 1.5; opacity: 0.85; }
+    </style>
+  </defs>
+  <!-- Main kite body (wau bulan shape) -->
+  <path class="wau-body"
+    d="M100,10 C130,30 180,60 175,110 C170,155 140,185 100,220
+       C60,185 30,155 25,110 C20,60 70,30 100,10 Z"
+    opacity="0.15"/>
+  <!-- Outline -->
+  <path class="wau-line"
+    d="M100,10 C130,30 180,60 175,110 C170,155 140,185 100,220
+       C60,185 30,155 25,110 C20,60 70,30 100,10 Z"/>
+  <!-- Crescent moon (bulan) in center -->
+  <circle cx="100" cy="105" r="38" class="wau-moon"/>
+  <circle cx="112" cy="98" r="30" fill="#1a4731" opacity="0.9"/>
+  <!-- Star next to crescent -->
+  <polygon
+    points="125,80 127,87 134,87 129,92 131,99 125,95 119,99 121,92 116,87 123,87"
+    fill="#c9a84c" opacity="0.85"/>
+  <!-- Decorative spine lines -->
+  <line x1="100" y1="10" x2="100" y2="220" class="wau-line"/>
+  <line x1="26"  y1="108" x2="174" y2="112" class="wau-line"/>
+  <!-- Bunga tanjung top and bottom -->
+  <circle cx="100" cy="10"  r="4" fill="#c9a84c" opacity="0.7"/>
+  <circle cx="100" cy="220" r="4" fill="#c9a84c" opacity="0.7"/>
+  <!-- Tail ribbon lines -->
+  <path d="M100,220 Q90,232 100,240 Q110,232 100,220" fill="#c9a84c" opacity="0.4"/>
+</svg>

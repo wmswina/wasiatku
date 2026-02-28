@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hubungi Kami – WasiatKu</title>
+  <meta name="description" content="Hubungi pasukan WasiatKu untuk sebarang pertanyaan tentang wasiat Islam. Kami sedia membantu anda." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/islamic-elements.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="topbar">
+    <span>☎ +6018-220 9929</span>
+    <span>✉ enquiry@wasiatku.com.my</span>
+    <span class="topbar-bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/wasiat-logo-header.png" alt="WasiatKu Logo" class="logo-img" />
+        <span class="logo-text">WasiatKu</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Laman Utama</a>
+        <a href="tentang-kami.html">Tentang Kami</a>
+        <a href="harga.html">Harga</a>
+        <a href="pelaksanaan.html">Pelaksanaan Wasiat</a>
+        <a href="perkongsian.html">Perkongsian</a>
+        <a href="soalan-lazim.html">Soalan Lazim</a>
+        <a href="hubungi-kami.html" class="active">Hubungi Kami</a>
+      </nav>
+      <a href="https://app.mysmartwills.com/?country=malaysia&service=wasiat" class="btn btn-primary nav-cta" target="_blank">Tulis Wasiat Sekarang</a>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <div class="page-hero-badge">📞 Hubungi Kami</div>
+      <h1>Kami Sedia Membantu<br/>Anda</h1>
+      <p>Ada pertanyaan tentang wasiat atau perkhidmatan kami? Pasukan kami sedia melayani anda dengan penuh amanah.</p>
+      <nav class="breadcrumb">
+        <a href="index.html">Laman Utama</a> <span>›</span> <span>Hubungi Kami</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section">
+    <div class="container">
+      <div class="contact-layout">
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <span class="section-tag">Maklumat Hubungan</span>
+          <h2>Jangan Segan<br/>Menghubungi Kami</h2>
+          <p>Kami berkomitmen untuk membalas setiap pertanyaan dalam masa 24 jam bekerja. InsyaAllah.</p>
+
+          <div class="contact-cards">
+            <a href="https://wa.me/60182209929" class="contact-card" target="_blank">
+              <div class="contact-card-icon">💬</div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+6018-220 9929</span>
+                <small>Balas pantas dalam masa 1 jam (waktu pejabat)</small>
+              </div>
+            </a>
+            <a href="tel:+60182209929" class="contact-card">
+              <div class="contact-card-icon">📞</div>
+              <div>
+                <strong>Telefon</strong>
+                <span>+6018-220 9929</span>
+                <small>Isnin – Jumaat, 9am – 6pm</small>
+              </div>
+            </a>
+            <a href="mailto:enquiry@wasiatku.com.my" class="contact-card">
+              <div class="contact-card-icon">✉</div>
+              <div>
+                <strong>E-mel</strong>
+                <span>enquiry@wasiatku.com.my</span>
+                <small>Balas dalam 24 jam bekerja</small>
+              </div>
+            </a>
+            <div class="contact-card">
+              <div class="contact-card-icon">📍</div>
+              <div>
+                <strong>Alamat Pejabat</strong>
+                <span>B-2-19, Blok Bougainvilla, 10 Boulevard</span>
+                <small>Lebuhraya Sprint, PJU6A, 47400 PJ, Selangor</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-bismillah">
+            <p class="arabic-text">اللَّهُمَّ يَسِّرْ وَلَا تُعَسِّرْ</p>
+            <p class="arabic-trans">"Ya Allah, permudahkanlah dan janganlah Engkau persukarkan."</p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap">
+          <h3>Hantar Pertanyaan</h3>
+          <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nama Penuh *</label>
+                <input type="text" id="name" name="name" placeholder="Contoh: Ahmad bin Abdullah" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">No. Telefon *</label>
+                <input type="tel" id="phone" name="phone" placeholder="0123456789" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat E-mel *</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Perihal Pertanyaan</label>
+              <select id="subject" name="subject">
+                <option value="">-- Pilih Topik --</option>
+                <option value="wasiat">Penulisan Wasiat</option>
+                <option value="harga">Harga & Pakej</option>
+                <option value="pelaksanaan">Pelaksanaan Wasiat</option>
+                <option value="teknikal">Masalah Teknikal</option>
+                <option value="lain">Lain-lain</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mesej / Pertanyaan *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tuliskan pertanyaan anda di sini..." required></textarea>
+            </div>
+            <div class="form-check">
+              <input type="checkbox" id="smartwriter" name="smartwriter" />
+              <label for="smartwriter">Saya memerlukan penulis profesional peribadi (SmartWriter) untuk membantu saya.</label>
+            </div>
+            <button type="submit" class="btn btn-primary w-full btn-large">
+              📨 Hantar Pertanyaan
+            </button>
+            <p class="form-note">* Semua maklumat adalah SULIT dan dilindungi mengikut Akta Perlindungan Data Peribadi 2010.</p>
+          </form>
+          <div id="formSuccess" class="form-success" style="display:none;">
+            <div class="success-icon">✅</div>
+            <h3>Jazakallahu Khayran!</h3>
+            <p>Pertanyaan anda telah berjaya dihantar. Kami akan menghubungi anda dalam masa 24 jam bekerja. InsyaAllah.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-pattern"></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><img src="assets/logo.svg" alt="WasiatKu" class="footer-logo-img" /><span>WasiatKu</span></div>
+        <p class="footer-tagline">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+        <p class="footer-desc">Perkhidmatan penulisan wasiat Islam dalam talian yang mudah, sah, dan dipercayai untuk rakyat Malaysia.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/smartwills.com.my/" target="_blank" class="social-btn">f</a>
+          <a href="https://www.instagram.com/smartwills.my/" target="_blank" class="social-btn">📷</a>
+          <a href="https://www.youtube.com/channel/UC4sIsrzxOq_4FgoPdi-83Rw" target="_blank" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Perkhidmatan</h4><ul><li><a href="https://app.mysmartwills.com/?country=malaysia&service=wasiat" target="_blank">Penulisan Wasiat</a></li><li><a href="pelaksanaan.html">Pelaksanaan Wasiat</a></li><li><a href="harga.html">Harga & Pakej</a></li></ul></div>
+      <div class="footer-col"><h4>Maklumat</h4><ul><li><a href="tentang-kami.html">Tentang Kami</a></li><li><a href="soalan-lazim.html">Soalan Lazim</a></li><li><a href="hubungi-kami.html">Hubungi Kami</a></li></ul></div>
+      <div class="footer-col"><h4>Hubungi Kami</h4><ul class="footer-contact"><li>📞 +6018-220 9929</li><li>✉ enquiry@wasiatku.com.my</li><li>📍 B-2-19, Blok Bougainvilla, PJU6A, PJ, Selangor</li></ul><div class="footer-cert"><span class="cert-badge">ISO 9001:2015</span><span class="cert-badge">Syariah Patuh</span></div></div>
+    </div>
+    <div class="footer-bottom"><div class="container footer-bottom-inner"><p>© 2023–2026 WasiatKu Fintech Sdn Bhd. Hak cipta terpelihara.</p><div class="footer-links"><a href="#">Terma & Syarat</a><a href="#">Terma Penggunaan</a></div></div></div>
+  </footer>
+
+  <a href="https://wa.me/60182209929" class="whatsapp-float" target="_blank">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32"><path fill="#fff" d="M16 2C8.28 2 2 8.28 2 16c0 2.47.67 4.79 1.84 6.78L2 30l7.4-1.81A14 14 0 0 0 16 30c7.72 0 14-6.28 14-14S23.72 2 16 2zm7.1 19.3c-.3.84-1.74 1.6-2.38 1.66-.64.06-1.26.3-4.25-.9-3.57-1.4-5.87-5.04-6.05-5.27-.18-.24-1.46-1.95-1.46-3.71s.92-2.63 1.25-2.99c.33-.36.72-.45.96-.45l.69.01c.22 0 .52-.08.81.62.3.72 1.02 2.48 1.11 2.66.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.37.38-.16.74.21.36.94 1.55 2.02 2.51 1.39 1.23 2.56 1.61 2.92 1.79.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.81-.18.33.12 2.1.99 2.46 1.17.36.18.6.27.69.42.09.15.09.87-.21 1.71z"/></svg>
+    <span>WhatsApp Kami</span>
+  </a>
+
+  <script src="js/main.js"></script>
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
